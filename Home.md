@@ -6,5 +6,5 @@ Se realizaron las siguietes actividades
 * Corporacion de  git
 * Conectar con github
 '''
-
+git commit
 '''
